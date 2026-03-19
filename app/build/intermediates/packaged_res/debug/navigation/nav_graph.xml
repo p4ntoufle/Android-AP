@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/gapFragment">
+
+    <!-- ── GAP ─────────────────────────────────────────────────── -->
+    <fragment android:id="@+id/gapFragment"
+        android:name="com.miseauvert.ui.gap.GAPFragment"
+        android:label="Mon compte">
+        <action android:id="@+id/action_gap_to_monCompte"   app:destination="@id/monCompteFragment"/>
+        <action android:id="@+id/action_gap_to_mesAnimaux"  app:destination="@id/mesAnimauxFragment"/>
+    </fragment>
+
+    <fragment android:id="@+id/monCompteFragment"
+        android:name="com.miseauvert.ui.gap.MonCompteFragment"
+        android:label="Mon compte"/>
+
+    <fragment android:id="@+id/mesAnimauxFragment"
+        android:name="com.miseauvert.ui.gap.MesAnimauxFragment"
+        android:label="Mes animaux">
+        <action android:id="@+id/action_mesAnimaux_to_animalDetail" app:destination="@id/animalDetailFragment"/>
+        <action android:id="@+id/action_mesAnimaux_to_animalForm"   app:destination="@id/animalFormFragment"/>
+    </fragment>
+
+    <fragment android:id="@+id/animalDetailFragment"
+        android:name="com.miseauvert.ui.gap.AnimalDetailFragment"
+        android:label="Fiche animal">
+        <argument android:name="animalId" app:argType="integer"/>
+        <action android:id="@+id/action_animalDetail_to_animalForm" app:destination="@id/animalFormFragment"/>
+    </fragment>
+
+    <fragment android:id="@+id/animalFormFragment"
+        android:name="com.miseauvert.ui.gap.AnimalFormFragment"
+        android:label="Animal">
+        <argument android:name="animalId" app:argType="integer" android:defaultValue="-1"/>
+    </fragment>
+
+    <!-- ── AVA ─────────────────────────────────────────────────── -->
+    <fragment android:id="@+id/avaFragment"
+        android:name="com.miseauvert.ui.ava.AVAFragment"
+        android:label="Vie des animaux"/>
+
+    <!-- ── GPB ─────────────────────────────────────────────────── -->
+    <fragment android:id="@+id/gpbFragment"
+        android:name="com.miseauvert.ui.gpb.GPBFragment"
+        android:label="Pensions"/>
+
+    <!-- ── FaSE ────────────────────────────────────────────────── -->
+    <fragment android:id="@+id/faseFragment"
+        android:name="com.miseauvert.ui.fase.FaSEFragment"
+        android:label="Factures"/>
+
+</navigation>

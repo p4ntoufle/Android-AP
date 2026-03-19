@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F0F4F0</color>
+    <color name="green_light">#7AAA74</color>
+    <color name="green_primary">#3A6B35</color>
+    <color name="red_error">#E74C3C</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">La Mise au Vert</string>
+    <style name="Theme.MiseAuVert" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryVariant">@color/green_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/green_primary</item>
+    </style>
+</resources>

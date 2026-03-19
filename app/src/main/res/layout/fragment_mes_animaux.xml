@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F0F4F0">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAnimaux" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:padding="16dp"
+        android:clipToPadding="false" android:paddingBottom="80dp"/>
+    <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="center" android:visibility="gone"/>
+    <TextView android:id="@+id/tvVide" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="center"
+        android:text="🐾&#10;&#10;Aucun animal enregistré" android:textSize="16sp"
+        android:textColor="#AAAAAA" android:gravity="center" android:visibility="gone"/>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fabAjouterAnimal" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="bottom|end"
+        android:layout_margin="16dp" android:text="+ Ajouter"
+        app:backgroundTint="#3A6B35" android:textColor="#FFFFFF"/>
+</FrameLayout>

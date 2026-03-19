@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center"
+    android:padding="32dp" android:background="#F0F4F0">
+    <TextView android:id="@+id/tvEmoji" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="56sp" android:layout_marginBottom="16dp"/>
+    <TextView android:id="@+id/tvTitre" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="22sp"
+        android:textStyle="bold" android:textColor="#3A6B35" android:layout_marginBottom="8dp"/>
+    <TextView android:id="@+id/tvDescription" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:textSize="14sp"
+        android:textColor="#AAAAAA" android:gravity="center" android:lineSpacingExtra="4dp"/>
+</LinearLayout>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F0F4F0">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:cardCornerRadius="16dp" app:cardElevation="3dp"
+            android:layout_marginBottom="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center" android:padding="28dp">
+                <TextView android:id="@+id/tvEmoji" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textSize="56sp" android:layout_marginBottom="8dp"/>
+                <TextView android:id="@+id/tvNom" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textSize="26sp"
+                    android:textStyle="bold" android:textColor="#333333"/>
+                <TextView android:id="@+id/tvEspece" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textSize="15sp"
+                    android:textColor="#3A6B35" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:cardCornerRadius="14dp" app:cardElevation="2dp"
+            android:layout_marginBottom="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:text="Informations" android:textSize="16sp" android:textStyle="bold"
+                    android:textColor="#3A6B35" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginBottom="12dp"/>
+                <!-- Rows -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:paddingBottom="10dp">
+                    <TextView android:text="Âge" android:textSize="14sp" android:textColor="#666666"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                    <TextView android:id="@+id/tvAge" android:textSize="14sp" android:textStyle="bold"
+                        android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:paddingBottom="10dp">
+                    <TextView android:text="Poids" android:textSize="14sp" android:textColor="#666666"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                    <TextView android:id="@+id/tvPoids" android:textSize="14sp" android:textStyle="bold"
+                        android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:paddingBottom="10dp">
+                    <TextView android:text="Carnet vaccination" android:textSize="14sp" android:textColor="#666666"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                    <TextView android:id="@+id/tvCarnet" android:textSize="14sp" android:textStyle="bold"
+                        android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:paddingBottom="10dp">
+                    <TextView android:text="Vaccin à jour" android:textSize="14sp" android:textColor="#666666"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                    <TextView android:id="@+id/tvVaccin" android:textSize="14sp" android:textStyle="bold"
+                        android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView android:text="Vermifuge à jour" android:textSize="14sp" android:textColor="#666666"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                    <TextView android:id="@+id/tvVermifuge" android:textSize="14sp" android:textStyle="bold"
+                        android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnModifier"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="✏️  Modifier" android:padding="14dp"
+            app:backgroundTint="#3A6B35" app:cornerRadius="12dp" android:layout_marginBottom="12dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnSupprimer"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🗑  Supprimer" android:textColor="#E74C3C"
+            app:strokeColor="#E74C3C" app:cornerRadius="12dp" android:padding="14dp"/>
+    </LinearLayout>
+</ScrollView>
