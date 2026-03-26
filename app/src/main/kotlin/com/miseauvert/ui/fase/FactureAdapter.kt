@@ -6,17 +6,23 @@ import androidx.recyclerview.widget.RecyclerView
 import com.miseauvert.databinding.ItemFactureBinding
 import com.miseauvert.models.Facture
 
-class FactureAdapter(private val factures: List<Facture>) :
-    RecyclerView.Adapter<FactureAdapter.ViewHolder>() {
+class FactureAdapter(
+    private val factures: List<Facture>,
+    private val onDownloadClick: (Facture) -> Unit
+) : RecyclerView.Adapter<FactureAdapter.ViewHolder>() {
 
     inner class ViewHolder(private val binding: ItemFactureBinding) :
         RecyclerView.ViewHolder(binding.root) {
 
         fun bind(f: Facture) {
             binding.tvFactureNumero.text  = "N° ${f.numero}"
-            binding.tvFacturePension.text = ""
+            binding.tvFacturePension.text = f.pension?.nom ?: ""
             binding.tvFactureDate.text    = f.date
             binding.tvFactureMontant.text = "%.2f €".format(f.montantTtc)
+
+            binding.root.setOnClickListener {
+                onDownloadClick(f)
+            }
         }
     }
 

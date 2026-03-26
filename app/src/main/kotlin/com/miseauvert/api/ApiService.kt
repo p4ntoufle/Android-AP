@@ -38,4 +38,8 @@ interface ApiService {
     // ── Factures ─────────────────────────────────────────────────────────────
     @GET("factures")
     suspend fun getFactures(): List<Facture>
+
+    @GET("factures/{id}/download")
+    @Streaming
+    suspend fun downloadFacture(@Path("id") id: Int): okhttp3.ResponseBody
 }

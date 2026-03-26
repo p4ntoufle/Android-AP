@@ -42,7 +42,13 @@ data class Animal(
 data class Facture(
     val id: Int = 0,
     val numero: String = "",
-    val date: String = "",
-    @SerializedName("montant_ttc") val montantTtc: Double = 0.0,
-    @SerializedName("pdf_url")     val pdfUrl: String? = null
+    @SerializedName("issued_at") val date: String = "",
+    @SerializedName("total_ttc") val montantTtc: Double = 0.0,
+    @SerializedName("pdf_path")  val pdfUrl: String? = null,
+    val pension: Pension? = null
+)
+
+data class Pension(
+    val id: Int = 0,
+    val nom: String = ""
 )

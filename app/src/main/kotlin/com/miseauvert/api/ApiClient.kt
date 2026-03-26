@@ -6,9 +6,7 @@ import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
 object ApiClient {
-
-    // ⚠️ Remplace par l'IP de ton serveur Laravel
-    const val BASE_URL = "http://10.129.136.88:8000/api/"
+    const val BASE_URL = "http://172.23.10.45:80/api/"
 
     private var token: String? = null
     private var _retrofit: Retrofit? = null
