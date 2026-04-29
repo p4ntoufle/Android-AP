@@ -1,86 +1,86 @@
 [
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\drawable_spinner_bg.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\drawable\\spinner_bg.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/drawable_ic_invoice.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/drawable/ic_invoice.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_fragment_gap.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\fragment_gap.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/drawable_ic_home.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/drawable/ic_home.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\color_nav_item_color.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\color\\nav_item_color.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/navigation_nav_graph.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/navigation/nav_graph.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\xml_network_security_config.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\xml\\network_security_config.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_fragment_placeholder.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/fragment_placeholder.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_fragment_fase.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\fragment_fase.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_fragment_animal_detail.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/fragment_animal_detail.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\drawable_ic_home.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\drawable\\ic_home.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/drawable_ic_health.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/drawable/ic_health.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\drawable_ic_invoice.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\drawable\\ic_invoice.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/xml_network_security_config.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/xml/network_security_config.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\activity_main.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/drawable_spinner_bg.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/drawable/spinner_bg.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\menu_bottom_nav_menu.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\menu\\bottom_nav_menu.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_fragment_gap.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/fragment_gap.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_item_facture.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\item_facture.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_fragment_mon_compte.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/fragment_mon_compte.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_fragment_animal_form.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\fragment_animal_form.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_item_animal.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/item_animal.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\drawable_ic_health.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\drawable\\ic_health.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_item_facture.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/item_facture.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_fragment_placeholder.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\fragment_placeholder.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_activity_login.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/activity_login.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_fragment_animal_detail.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\fragment_animal_detail.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/drawable_ic_account.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/drawable/ic_account.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\navigation_nav_graph.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\navigation\\nav_graph.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_activity_main.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\drawable_ic_account.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\drawable\\ic_account.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/color_nav_item_color.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/color/nav_item_color.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_activity_login.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\activity_login.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_fragment_fase.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/fragment_fase.xml"
+    },
+    {
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_fragment_mes_animaux.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/fragment_mes_animaux.xml"
+    },
+    {
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/menu_bottom_nav_menu.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/menu/bottom_nav_menu.xml"
     },
     {
         "merged": "com.miseauvert.app-merged_res-47:/xml_network_security_config.xml.flat",
         "source": "com.miseauvert.app-main-49:/xml/network_security_config.xml"
     },
     {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_item_animal.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\item_animal.xml"
-    },
-    {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_fragment_mes_animaux.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\fragment_mes_animaux.xml"
-    },
-    {
-        "merged": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-merged_res-47:\\layout_fragment_mon_compte.xml.flat",
-        "source": "C:\\Users\\ndetant\\.gradle\\daemon\\9.0-milestone-1\\com.miseauvert.app-main-49:\\layout\\fragment_mon_compte.xml"
+        "merged": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-merged_res-47:/layout_fragment_animal_form.xml.flat",
+        "source": "/Users/louis/.gradle/daemon/9.0-milestone-1/com.miseauvert.app-main-49:/layout/fragment_animal_form.xml"
     }
 ]

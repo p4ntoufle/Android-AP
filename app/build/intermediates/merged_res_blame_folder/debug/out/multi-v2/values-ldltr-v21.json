@@ -4,7 +4,7 @@
             "outputFile": "com.miseauvert.app-mergeDebugResources-45:/values-ldltr-v21/values-ldltr-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\ndetant\\.gradle\\caches\\9.0-milestone-1\\transforms\\9aa8cf847ffc31a370f2b315299af42f\\transformed\\appcompat-1.6.1\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "source": "/Users/louis/.gradle/caches/9.0-milestone-1/transforms/9aa8cf847ffc31a370f2b315299af42f/transformed/appcompat-1.6.1/res/values-ldltr-v21/values-ldltr-v21.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

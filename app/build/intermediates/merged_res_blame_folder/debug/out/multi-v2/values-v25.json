@@ -4,7 +4,7 @@
             "outputFile": "com.miseauvert.app-mergeDebugResources-45:/values-v25/values-v25.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\ndetant\\.gradle\\caches\\9.0-milestone-1\\transforms\\9aa8cf847ffc31a370f2b315299af42f\\transformed\\appcompat-1.6.1\\res\\values-v25\\values-v25.xml",
+                    "source": "/Users/louis/.gradle/caches/9.0-milestone-1/transforms/9aa8cf847ffc31a370f2b315299af42f/transformed/appcompat-1.6.1/res/values-v25/values-v25.xml",
                     "from": {
                         "startLines": "2,3,4,6",
                         "startColumns": "4,4,4,4",

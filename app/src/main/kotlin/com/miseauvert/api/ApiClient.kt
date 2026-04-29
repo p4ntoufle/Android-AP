@@ -6,7 +6,7 @@ import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
 object ApiClient {
-    const val BASE_URL = "http://172.23.10.45:80/api/"
+    const val BASE_URL = "http://192.168.139.3:8000/api/"
 
     private var token: String? = null
     private var _retrofit: Retrofit? = null
