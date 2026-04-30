@@ -1,0 +1,4 @@
+com.miseauvert.test.app-androidTest-0 /Users/louis/Code/StudioProjects/2026-SIO-GROUPE-3-Mise-au-vert/app/build/generated/res/resValues/androidTest/debug
+com.miseauvert.test.app-mergeDebugAndroidTestResources-1 /Users/louis/Code/StudioProjects/2026-SIO-GROUPE-3-Mise-au-vert/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.miseauvert.test.app-mergeDebugAndroidTestResources-2 /Users/louis/Code/StudioProjects/2026-SIO-GROUPE-3-Mise-au-vert/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.miseauvert.test.app-merged_res-3 /Users/louis/Code/StudioProjects/2026-SIO-GROUPE-3-Mise-au-vert/app/build/intermediates/merged_res/debugAndroidTest

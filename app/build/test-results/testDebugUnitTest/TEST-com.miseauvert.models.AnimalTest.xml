@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.miseauvert.models.AnimalTest" tests="22" skipped="0" failures="0" errors="0" timestamp="2026-04-30T11:06:16.656Z" hostname="Toucan-deluxe" time="0.031">
+  <properties/>
+  <testcase name="testAnimalModificationVaccin()" classname="com.miseauvert.models.AnimalTest" time="0.005"/>
+  <testcase name="testAnimalVermifugeAJour()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalEspeceValide()" classname="com.miseauvert.models.AnimalTest" time="0.007"/>
+  <testcase name="testAnimalSansDescription()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalCreation()" classname="com.miseauvert.models.AnimalTest" time="0.001"/>
+  <testcase name="testAnimalDefaultValues()" classname="com.miseauvert.models.AnimalTest" time="0.001"/>
+  <testcase name="testAnimalChat()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalCopy()" classname="com.miseauvert.models.AnimalTest" time="0.001"/>
+  <testcase name="testAnimalNomValide()" classname="com.miseauvert.models.AnimalTest" time="0.004"/>
+  <testcase name="testAnimalWithPartialData()" classname="com.miseauvert.models.AnimalTest" time="0.001"/>
+  <testcase name="testAnimalChien()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalPoids()" classname="com.miseauvert.models.AnimalTest" time="0.001"/>
+  <testcase name="testAnimalAvecDescription()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalSansDocuments()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalDescriptionVide()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalAgeNégatif()" classname="com.miseauvert.models.AnimalTest" time="0.001"/>
+  <testcase name="testAnimalVaccinAJour()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalPoidsNegatif()" classname="com.miseauvert.models.AnimalTest" time="0.001"/>
+  <testcase name="testAnimalModificationAge()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testListeAnimauxMultiples()" classname="com.miseauvert.models.AnimalTest" time="0.002"/>
+  <testcase name="testAnimalAge()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <testcase name="testAnimalCarnetVaccinationP()" classname="com.miseauvert.models.AnimalTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
